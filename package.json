@@ -1,0 +1,37 @@
+{
+  "name": "quizarena",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "node tools/content.mjs public dev",
+    "dev:preview": "node tools/content.mjs preview dev",
+    "build": "node tools/content.mjs public build",
+    "build:preview": "node tools/content.mjs preview build",
+    "lint": "eslint src tests tools/*.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "playwright test storage.spec.ts",
+    "test:e2e": "playwright test onboarding.spec.ts",
+    "content:check": "python3 tools/check_question_bank.py"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "@axe-core/playwright": "4.14.1"
+  }
+}

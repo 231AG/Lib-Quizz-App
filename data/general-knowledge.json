@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "GK-001",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the capital of Ghana?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tamale"
+      },
+      {
+        "id": "B",
+        "text": "Kumasi"
+      },
+      {
+        "id": "C",
+        "text": "Cape Coast"
+      },
+      {
+        "id": "D",
+        "text": "Accra"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Accra is Ghana's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-002",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the capital of Sierra Leone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bo"
+      },
+      {
+        "id": "B",
+        "text": "Freetown"
+      },
+      {
+        "id": "C",
+        "text": "Kenema"
+      },
+      {
+        "id": "D",
+        "text": "Makeni"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Freetown is the national capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-003",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the capital of Côte d’Ivoire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yamoussoukro"
+      },
+      {
+        "id": "B",
+        "text": "San Pedro"
+      },
+      {
+        "id": "C",
+        "text": "Bouaké"
+      },
+      {
+        "id": "D",
+        "text": "Abidjan"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Yamoussoukro is the official capital; Abidjan remains a major economic center.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-004",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the capital of Nigeria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ibadan"
+      },
+      {
+        "id": "B",
+        "text": "Abuja"
+      },
+      {
+        "id": "C",
+        "text": "Kano"
+      },
+      {
+        "id": "D",
+        "text": "Lagos"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Abuja is Nigeria's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-005",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the capital of Guinea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kindia"
+      },
+      {
+        "id": "B",
+        "text": "Conakry"
+      },
+      {
+        "id": "C",
+        "text": "Labé"
+      },
+      {
+        "id": "D",
+        "text": "Kankan"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Conakry is Guinea's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-006",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which country has Nairobi as its capital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tanzania"
+      },
+      {
+        "id": "B",
+        "text": "Uganda"
+      },
+      {
+        "id": "C",
+        "text": "Rwanda"
+      },
+      {
+        "id": "D",
+        "text": "Kenya"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Nairobi is the capital of Kenya.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-007",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the capital of Ethiopia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gondar"
+      },
+      {
+        "id": "B",
+        "text": "Addis Ababa"
+      },
+      {
+        "id": "C",
+        "text": "Dire Dawa"
+      },
+      {
+        "id": "D",
+        "text": "Mekelle"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Addis Ababa is Ethiopia's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-008",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country has Dakar as its capital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Senegal"
+      },
+      {
+        "id": "B",
+        "text": "Guinea"
+      },
+      {
+        "id": "C",
+        "text": "Mali"
+      },
+      {
+        "id": "D",
+        "text": "Mauritania"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Dakar is the capital of Senegal.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-009",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is the capital of Botswana?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gaborone"
+      },
+      {
+        "id": "B",
+        "text": "Francistown"
+      },
+      {
+        "id": "C",
+        "text": "Maun"
+      },
+      {
+        "id": "D",
+        "text": "Lobatse"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Gaborone is Botswana's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-010",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country has Kigali as its capital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kenya"
+      },
+      {
+        "id": "B",
+        "text": "Uganda"
+      },
+      {
+        "id": "C",
+        "text": "Burundi"
+      },
+      {
+        "id": "D",
+        "text": "Rwanda"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Kigali is the capital of Rwanda.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-011",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the capital of Japan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nagoya"
+      },
+      {
+        "id": "B",
+        "text": "Tokyo"
+      },
+      {
+        "id": "C",
+        "text": "Osaka"
+      },
+      {
+        "id": "D",
+        "text": "Kyoto"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Tokyo is Japan's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-012",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the capital of Canada?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ottawa"
+      },
+      {
+        "id": "B",
+        "text": "Toronto"
+      },
+      {
+        "id": "C",
+        "text": "Vancouver"
+      },
+      {
+        "id": "D",
+        "text": "Montreal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Ottawa is the federal capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-013",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the capital of Australia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sydney"
+      },
+      {
+        "id": "B",
+        "text": "Canberra"
+      },
+      {
+        "id": "C",
+        "text": "Melbourne"
+      },
+      {
+        "id": "D",
+        "text": "Perth"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Canberra is the national capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-014",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which city is Brazil's capital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brasília"
+      },
+      {
+        "id": "B",
+        "text": "São Paulo"
+      },
+      {
+        "id": "C",
+        "text": "Rio de Janeiro"
+      },
+      {
+        "id": "D",
+        "text": "Salvador"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Brasília is the federal capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-015",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is the capital of Mongolia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bishkek"
+      },
+      {
+        "id": "B",
+        "text": "Astana"
+      },
+      {
+        "id": "C",
+        "text": "Tashkent"
+      },
+      {
+        "id": "D",
+        "text": "Ulaanbaatar"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Ulaanbaatar is Mongolia's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-016",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which country has Ljubljana as its capital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slovakia"
+      },
+      {
+        "id": "B",
+        "text": "Croatia"
+      },
+      {
+        "id": "C",
+        "text": "Serbia"
+      },
+      {
+        "id": "D",
+        "text": "Slovenia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Ljubljana is Slovenia's capital.",
+    "sources": [
+      {
+        "title": "Country Atlas – National capitals (Wikidata-based)",
+        "url": "https://thecountryatlas.com/capitals/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-017",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which ocean has the largest surface area?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pacific Ocean"
+      },
+      {
+        "id": "B",
+        "text": "Indian Ocean"
+      },
+      {
+        "id": "C",
+        "text": "Atlantic Ocean"
+      },
+      {
+        "id": "D",
+        "text": "Arctic Ocean"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The Pacific is the largest ocean basin.",
+    "sources": [
+      {
+        "title": "NOAA – Largest ocean basin",
+        "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-018",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Approximately what percentage of Earth's surface is covered by the global ocean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "91%"
+      },
+      {
+        "id": "B",
+        "text": "51%"
+      },
+      {
+        "id": "C",
+        "text": "71%"
+      },
+      {
+        "id": "D",
+        "text": "31%"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Ocean water covers about 71 percent of Earth's surface.",
+    "sources": [
+      {
+        "title": "NOAA – How many oceans are there?",
+        "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-019",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many named oceans are conventionally recognized when the Southern Ocean is included?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The five are Pacific, Atlantic, Indian, Arctic and Southern.",
+    "sources": [
+      {
+        "title": "NOAA – How many oceans are there?",
+        "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-020",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many planets orbit the Sun in the standard modern classification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The solar system has eight planets under the IAU classification.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-021",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which planet is nearest to the Sun?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Venus"
+      },
+      {
+        "id": "B",
+        "text": "Mercury"
+      },
+      {
+        "id": "C",
+        "text": "Mars"
+      },
+      {
+        "id": "D",
+        "text": "Earth"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Mercury is the innermost planet.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-022",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which planet is the largest in our solar system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saturn"
+      },
+      {
+        "id": "B",
+        "text": "Jupiter"
+      },
+      {
+        "id": "C",
+        "text": "Uranus"
+      },
+      {
+        "id": "D",
+        "text": "Neptune"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Jupiter is the largest planet.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-023",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which planet is fourth from the Sun?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Earth"
+      },
+      {
+        "id": "B",
+        "text": "Jupiter"
+      },
+      {
+        "id": "C",
+        "text": "Mars"
+      },
+      {
+        "id": "D",
+        "text": "Venus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Mars follows Earth in orbital order.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-024",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which planet is the second largest in the solar system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Earth"
+      },
+      {
+        "id": "B",
+        "text": "Uranus"
+      },
+      {
+        "id": "C",
+        "text": "Neptune"
+      },
+      {
+        "id": "D",
+        "text": "Saturn"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Saturn is second in planetary size after Jupiter.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-025",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which planet is eighth from the Sun?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jupiter"
+      },
+      {
+        "id": "B",
+        "text": "Neptune"
+      },
+      {
+        "id": "C",
+        "text": "Saturn"
+      },
+      {
+        "id": "D",
+        "text": "Uranus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Neptune is the outermost recognized planet.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-026",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which of these is classified as an ice giant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jupiter"
+      },
+      {
+        "id": "B",
+        "text": "Uranus"
+      },
+      {
+        "id": "C",
+        "text": "Mercury"
+      },
+      {
+        "id": "D",
+        "text": "Mars"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Uranus and Neptune are ice giants.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-027",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which of these is a terrestrial planet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uranus"
+      },
+      {
+        "id": "B",
+        "text": "Saturn"
+      },
+      {
+        "id": "C",
+        "text": "Neptune"
+      },
+      {
+        "id": "D",
+        "text": "Venus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Venus is one of the four rocky inner planets.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-028",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which dwarf planet is located in the main asteroid belt?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eris"
+      },
+      {
+        "id": "B",
+        "text": "Pluto"
+      },
+      {
+        "id": "C",
+        "text": "Haumea"
+      },
+      {
+        "id": "D",
+        "text": "Ceres"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Ceres is the dwarf planet between the orbits of Mars and Jupiter.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-029",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In what year was Pluto reclassified as a dwarf planet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2006"
+      },
+      {
+        "id": "B",
+        "text": "1996"
+      },
+      {
+        "id": "C",
+        "text": "2010"
+      },
+      {
+        "id": "D",
+        "text": "2015"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The IAU adopted its new planet definition in 2006.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-030",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which planet is third largest by diameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neptune"
+      },
+      {
+        "id": "B",
+        "text": "Earth"
+      },
+      {
+        "id": "C",
+        "text": "Uranus"
+      },
+      {
+        "id": "D",
+        "text": "Saturn"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Uranus ranks third in diameter after Jupiter and Saturn.",
+    "sources": [
+      {
+        "title": "NASA – About the planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-031",
+    "category": "General Knowledge",
+    "subcategory": "Space",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What type of celestial object is the Sun?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moon"
+      },
+      {
+        "id": "B",
+        "text": "Star"
+      },
+      {
+        "id": "C",
+        "text": "Planet"
+      },
+      {
+        "id": "D",
+        "text": "Asteroid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The Sun is the star at the center of the solar system.",
+    "sources": [
+      {
+        "title": "NASA – Solar system facts",
+        "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-032",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which element has the symbol O?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Osmium"
+      },
+      {
+        "id": "C",
+        "text": "Gold"
+      },
+      {
+        "id": "D",
+        "text": "Carbon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "O is the chemical symbol for oxygen.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-033",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which element has the symbol Fe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron"
+      },
+      {
+        "id": "B",
+        "text": "Francium"
+      },
+      {
+        "id": "C",
+        "text": "Fluorine"
+      },
+      {
+        "id": "D",
+        "text": "Fermium"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Fe is the symbol of iron.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-034",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which element has the symbol Na?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium"
+      },
+      {
+        "id": "B",
+        "text": "Neon"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "D",
+        "text": "Nickel"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Na identifies sodium.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-035",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the chemical symbol for potassium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Pt"
+      },
+      {
+        "id": "C",
+        "text": "K"
+      },
+      {
+        "id": "D",
+        "text": "Po"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Potassium is represented by K.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-036",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which element has the symbol Au?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper"
+      },
+      {
+        "id": "B",
+        "text": "Aluminium"
+      },
+      {
+        "id": "C",
+        "text": "Gold"
+      },
+      {
+        "id": "D",
+        "text": "Silver"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Au represents gold.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-037",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which element has the symbol Ag?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aluminium"
+      },
+      {
+        "id": "B",
+        "text": "Gold"
+      },
+      {
+        "id": "C",
+        "text": "Argon"
+      },
+      {
+        "id": "D",
+        "text": "Silver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Ag is silver's chemical symbol.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-038",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which element has the symbol W?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zinc"
+      },
+      {
+        "id": "B",
+        "text": "Tungsten"
+      },
+      {
+        "id": "C",
+        "text": "Tin"
+      },
+      {
+        "id": "D",
+        "text": "Titanium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "W is the symbol for tungsten, also called wolfram.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-039",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which element has atomic number 6?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boron"
+      },
+      {
+        "id": "B",
+        "text": "Carbon"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Carbon has six protons.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-040",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which element has atomic number 26?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nickel"
+      },
+      {
+        "id": "B",
+        "text": "Zinc"
+      },
+      {
+        "id": "C",
+        "text": "Iron"
+      },
+      {
+        "id": "D",
+        "text": "Copper"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Iron has atomic number 26.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-041",
+    "category": "General Knowledge",
+    "subcategory": "Chemistry",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the chemical symbol for lead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pt"
+      },
+      {
+        "id": "B",
+        "text": "Li"
+      },
+      {
+        "id": "C",
+        "text": "Pb"
+      },
+      {
+        "id": "D",
+        "text": "Pd"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lead is identified by Pb.",
+    "sources": [
+      {
+        "title": "IUPAC – Periodic table of elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-042",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the SI base unit of length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Litre"
+      },
+      {
+        "id": "B",
+        "text": "Metre"
+      },
+      {
+        "id": "C",
+        "text": "Gram"
+      },
+      {
+        "id": "D",
+        "text": "Second"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Length is measured in metres in the SI base system.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-043",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the SI base unit of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram"
+      },
+      {
+        "id": "B",
+        "text": "Pound"
+      },
+      {
+        "id": "C",
+        "text": "Newton"
+      },
+      {
+        "id": "D",
+        "text": "Kilogram"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The kilogram, not the gram, is the base unit of mass.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-044",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the SI base unit of time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minute"
+      },
+      {
+        "id": "B",
+        "text": "Day"
+      },
+      {
+        "id": "C",
+        "text": "Second"
+      },
+      {
+        "id": "D",
+        "text": "Hour"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The second is the base unit of time.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-045",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the SI base unit of electric current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampere"
+      },
+      {
+        "id": "B",
+        "text": "Ohm"
+      },
+      {
+        "id": "C",
+        "text": "Watt"
+      },
+      {
+        "id": "D",
+        "text": "Volt"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Electric current uses the ampere.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-046",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the SI base unit of thermodynamic temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degree Fahrenheit"
+      },
+      {
+        "id": "B",
+        "text": "Kelvin"
+      },
+      {
+        "id": "C",
+        "text": "Degree Celsius"
+      },
+      {
+        "id": "D",
+        "text": "Joule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The kelvin is the SI base unit of thermodynamic temperature.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-047",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which SI base unit measures luminous intensity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candela"
+      },
+      {
+        "id": "B",
+        "text": "Lumen"
+      },
+      {
+        "id": "C",
+        "text": "Lux"
+      },
+      {
+        "id": "D",
+        "text": "Watt"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Candela is the base unit for luminous intensity.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-048",
+    "category": "General Knowledge",
+    "subcategory": "Measurement",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which SI base unit measures amount of substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kilogram"
+      },
+      {
+        "id": "B",
+        "text": "Pascal"
+      },
+      {
+        "id": "C",
+        "text": "Litre"
+      },
+      {
+        "id": "D",
+        "text": "Mole"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Amount of substance is measured in moles.",
+    "sources": [
+      {
+        "title": "NIST – SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-049",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What process allows green plants to use sunlight to produce sugars?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photosynthesis"
+      },
+      {
+        "id": "B",
+        "text": "Digestion"
+      },
+      {
+        "id": "C",
+        "text": "Fermentation"
+      },
+      {
+        "id": "D",
+        "text": "Respiration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Photosynthesis converts light energy into chemical energy.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Overview of photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-050",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which organelle contains most of the DNA in a typical animal cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysosome"
+      },
+      {
+        "id": "B",
+        "text": "Nucleus"
+      },
+      {
+        "id": "C",
+        "text": "Ribosome"
+      },
+      {
+        "id": "D",
+        "text": "Golgi apparatus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Most DNA in a typical animal cell is nuclear DNA.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 4 summary",
+        "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-051",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which organelle produces most ATP during aerobic cellular respiration in typical eukaryotic cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleolus"
+      },
+      {
+        "id": "B",
+        "text": "Mitochondrion"
+      },
+      {
+        "id": "C",
+        "text": "Lysosome"
+      },
+      {
+        "id": "D",
+        "text": "Golgi apparatus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Mitochondria are the primary ATP producers during aerobic respiration.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 4 summary",
+        "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-052",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which cellular structure assembles proteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribosome"
+      },
+      {
+        "id": "B",
+        "text": "Vacuole"
+      },
+      {
+        "id": "C",
+        "text": "Lysosome"
+      },
+      {
+        "id": "D",
+        "text": "Nucleolus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Ribosomes translate genetic instructions into proteins.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 4 summary",
+        "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-053",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "In which region of the nucleus are ribosomal subunits assembled?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm"
+      },
+      {
+        "id": "B",
+        "text": "Cell membrane"
+      },
+      {
+        "id": "C",
+        "text": "Nucleolus"
+      },
+      {
+        "id": "D",
+        "text": "Nuclear envelope"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The nucleolus is involved in ribosomal subunit assembly.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 4 summary",
+        "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-054",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which organelle enables photosynthesis in green plant cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloroplast"
+      },
+      {
+        "id": "B",
+        "text": "Lysosome"
+      },
+      {
+        "id": "C",
+        "text": "Nucleolus"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondrion"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Chloroplasts capture light for photosynthesis.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Themes and concepts",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-055",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which of these is a eukaryotic organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Archaeon"
+      },
+      {
+        "id": "B",
+        "text": "Human"
+      },
+      {
+        "id": "C",
+        "text": "Bacterium"
+      },
+      {
+        "id": "D",
+        "text": "Cyanobacterium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Human cells contain a membrane-bound nucleus.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Themes and concepts",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-056",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which structure separates the contents of a cell from its external environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleolus"
+      },
+      {
+        "id": "B",
+        "text": "Chromosome"
+      },
+      {
+        "id": "C",
+        "text": "Ribosome"
+      },
+      {
+        "id": "D",
+        "text": "Plasma membrane"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The plasma membrane forms the cell's outer boundary.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 4 summary",
+        "url": "https://openstax.org/books/biology-2e/pages/4-chapter-summary",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-057",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "How many chromosome pairs are typically present in human nucleated somatic cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "46"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "22"
+      },
+      {
+        "id": "D",
+        "text": "23"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Most human somatic cells contain 46 chromosomes in 23 pairs.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Chapter 14 introduction",
+        "url": "https://openstax.org/books/biology-2e/pages/14-introduction",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-058",
+    "category": "General Knowledge",
+    "subcategory": "Biology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does DNA stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dihydronucleic acid"
+      },
+      {
+        "id": "B",
+        "text": "Deoxyribosomal antigen"
+      },
+      {
+        "id": "C",
+        "text": "Dinitrogen acid"
+      },
+      {
+        "id": "D",
+        "text": "Deoxyribonucleic acid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "DNA is short for deoxyribonucleic acid.",
+    "sources": [
+      {
+        "title": "OpenStax Biology 2e – Themes and concepts",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-059",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which country won the first men's FIFA World Cup in 1930?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Argentina"
+      },
+      {
+        "id": "B",
+        "text": "Uruguay"
+      },
+      {
+        "id": "C",
+        "text": "Italy"
+      },
+      {
+        "id": "D",
+        "text": "Brazil"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Uruguay won the inaugural tournament.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup champions 1930–1978",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-060",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country won the men's FIFA World Cup in 1934?",
+    "options": [
+      {
+        "id": "A",
+        "text": "France"
+      },
+      {
+        "id": "B",
+        "text": "Uruguay"
+      },
+      {
+        "id": "C",
+        "text": "Germany"
+      },
+      {
+        "id": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Italy won the 1934 tournament.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup champions 1930–1978",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-061",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country won the men's FIFA World Cup in 1958?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brazil"
+      },
+      {
+        "id": "B",
+        "text": "Sweden"
+      },
+      {
+        "id": "C",
+        "text": "Argentina"
+      },
+      {
+        "id": "D",
+        "text": "Uruguay"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Brazil won the tournament in Sweden.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup champions 1930–1978",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-062",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which country won the men's FIFA World Cup in 1966?",
+    "options": [
+      {
+        "id": "A",
+        "text": "England"
+      },
+      {
+        "id": "B",
+        "text": "West Germany"
+      },
+      {
+        "id": "C",
+        "text": "Portugal"
+      },
+      {
+        "id": "D",
+        "text": "Brazil"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "England won the 1966 tournament.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup champions 1930–1978",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-063",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country won the men's FIFA World Cup in 1978?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Argentina"
+      },
+      {
+        "id": "B",
+        "text": "Brazil"
+      },
+      {
+        "id": "C",
+        "text": "Netherlands"
+      },
+      {
+        "id": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Argentina won the tournament on home soil.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup champions 1930–1978",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-064",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country hosted the men's FIFA World Cup in 1938?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uruguay"
+      },
+      {
+        "id": "B",
+        "text": "England"
+      },
+      {
+        "id": "C",
+        "text": "Italy"
+      },
+      {
+        "id": "D",
+        "text": "France"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The 1938 competition was held in France.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup archive",
+        "url": "https://www.archives.fifa.com/fifa_world_cup",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-065",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which country hosted the men's FIFA World Cup in 1950?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Argentina"
+      },
+      {
+        "id": "B",
+        "text": "Chile"
+      },
+      {
+        "id": "C",
+        "text": "Brazil"
+      },
+      {
+        "id": "D",
+        "text": "Uruguay"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Brazil hosted the 1950 tournament.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup archive",
+        "url": "https://www.archives.fifa.com/fifa_world_cup",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-066",
+    "category": "General Knowledge",
+    "subcategory": "Sports",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country hosted the men's FIFA World Cup in 1966?",
+    "options": [
+      {
+        "id": "A",
+        "text": "England"
+      },
+      {
+        "id": "B",
+        "text": "Spain"
+      },
+      {
+        "id": "C",
+        "text": "France"
+      },
+      {
+        "id": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "England hosted the 1966 competition.",
+    "sources": [
+      {
+        "title": "FIFA – World Cup archive",
+        "url": "https://www.archives.fifa.com/fifa_world_cup",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-067",
+    "category": "General Knowledge",
+    "subcategory": "World institutions",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year was the United Nations established?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1919"
+      },
+      {
+        "id": "B",
+        "text": "1955"
+      },
+      {
+        "id": "C",
+        "text": "1939"
+      },
+      {
+        "id": "D",
+        "text": "1945"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The UN came into existence in 1945.",
+    "sources": [
+      {
+        "title": "United Nations – About us",
+        "url": "https://www.un.org/en/about-us",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-068",
+    "category": "General Knowledge",
+    "subcategory": "World institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "On which date did the UN Charter enter into force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 December 1948"
+      },
+      {
+        "id": "B",
+        "text": "1 January 1946"
+      },
+      {
+        "id": "C",
+        "text": "24 October 1945"
+      },
+      {
+        "id": "D",
+        "text": "26 June 1945"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The Charter became effective on October 24, 1945.",
+    "sources": [
+      {
+        "title": "United Nations – Charter",
+        "url": "https://www.un.org/en/about-us/un-charter/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-069",
+    "category": "General Knowledge",
+    "subcategory": "World institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which city was the UN Charter signed in June 1945?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paris"
+      },
+      {
+        "id": "B",
+        "text": "Geneva"
+      },
+      {
+        "id": "C",
+        "text": "San Francisco"
+      },
+      {
+        "id": "D",
+        "text": "New York"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The signing took place in San Francisco.",
+    "sources": [
+      {
+        "title": "United Nations – Charter",
+        "url": "https://www.un.org/en/about-us/un-charter/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-070",
+    "category": "General Knowledge",
+    "subcategory": "World institutions",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "How many original member states did the United Nations have in 1945?",
+    "options": [
+      {
+        "id": "A",
+        "text": "193"
+      },
+      {
+        "id": "B",
+        "text": "45"
+      },
+      {
+        "id": "C",
+        "text": "60"
+      },
+      {
+        "id": "D",
+        "text": "51"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The UN started with 51 members.",
+    "sources": [
+      {
+        "title": "United Nations – About us",
+        "url": "https://www.un.org/en/about-us",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-071",
+    "category": "General Knowledge",
+    "subcategory": "World institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which city is home to the main United Nations headquarters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New York City"
+      },
+      {
+        "id": "B",
+        "text": "Geneva"
+      },
+      {
+        "id": "C",
+        "text": "Vienna"
+      },
+      {
+        "id": "D",
+        "text": "The Hague"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The UN's main headquarters is in New York City.",
+    "sources": [
+      {
+        "title": "United Nations – History",
+        "url": "https://www.un.org/about-us/history-of-the-un",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-072",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does CPU stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Central Processing Unit"
+      },
+      {
+        "id": "B",
+        "text": "Core Processing User"
+      },
+      {
+        "id": "C",
+        "text": "Computer Programming Utility"
+      },
+      {
+        "id": "D",
+        "text": "Central Power Unit"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The CPU processes program instructions.",
+    "sources": [
+      {
+        "title": "BCcampus Open Education – Computer terminology",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-computer-terminologies-and-acronyms/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-073",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does RAM stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remote Application Memory"
+      },
+      {
+        "id": "B",
+        "text": "Rapid Allocation Machine"
+      },
+      {
+        "id": "C",
+        "text": "Random Access Memory"
+      },
+      {
+        "id": "D",
+        "text": "Read Access Module"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "RAM is random-access memory.",
+    "sources": [
+      {
+        "title": "BCcampus Open Education – Computer terminology",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-computer-terminologies-and-acronyms/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-074",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which type of memory normally loses its contents when power is removed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flash storage"
+      },
+      {
+        "id": "B",
+        "text": "ROM"
+      },
+      {
+        "id": "C",
+        "text": "Hard disk storage"
+      },
+      {
+        "id": "D",
+        "text": "RAM"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Conventional RAM is volatile.",
+    "sources": [
+      {
+        "title": "BCcampus Open Education – Computer terminology",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-computer-terminologies-and-acronyms/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-075",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What does URL stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unified Resource Language"
+      },
+      {
+        "id": "B",
+        "text": "Uniform Response Layer"
+      },
+      {
+        "id": "C",
+        "text": "Uniform Resource Locator"
+      },
+      {
+        "id": "D",
+        "text": "Universal Routing Link"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A URL identifies the location of a resource.",
+    "sources": [
+      {
+        "title": "BCcampus Open Education – Computer terminology",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-computer-terminologies-and-acronyms/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-076",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What does HTTP stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Host Transfer Technology Process"
+      },
+      {
+        "id": "B",
+        "text": "High Transfer Text Protocol"
+      },
+      {
+        "id": "C",
+        "text": "Hypertext Transmission Program"
+      },
+      {
+        "id": "D",
+        "text": "Hypertext Transfer Protocol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "HTTP defines how web clients and servers communicate.",
+    "sources": [
+      {
+        "title": "MDN – How the web works",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-077",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which two digits are used in the binary number system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 and 9"
+      },
+      {
+        "id": "B",
+        "text": "0 and 1"
+      },
+      {
+        "id": "C",
+        "text": "1 and 2"
+      },
+      {
+        "id": "D",
+        "text": "0 and 2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Binary is a base-two system.",
+    "sources": [
+      {
+        "title": "BCcampus Open Education – Computer terminology",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-computer-terminologies-and-acronyms/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-078",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What type of memory stores essential startup instructions and is nonvolatile?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volatile cache"
+      },
+      {
+        "id": "B",
+        "text": "RAM"
+      },
+      {
+        "id": "C",
+        "text": "ROM"
+      },
+      {
+        "id": "D",
+        "text": "CPU register"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "ROM is nonvolatile and commonly stores firmware.",
+    "sources": [
+      {
+        "title": "Emory University – Introduction to computers",
+        "url": "https://math.oxford.emory.edu/site/cs170/intro/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-079",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which small, fast memory stores frequently needed processor data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flash drive"
+      },
+      {
+        "id": "B",
+        "text": "Hard disk"
+      },
+      {
+        "id": "C",
+        "text": "Optical disc"
+      },
+      {
+        "id": "D",
+        "text": "Cache"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Cache provides rapid access to frequently used instructions and data.",
+    "sources": [
+      {
+        "title": "Emory University – Introduction to computers",
+        "url": "https://math.oxford.emory.edu/site/cs170/intro/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-080",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which technology is used primarily to structure content on a web page?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SQL"
+      },
+      {
+        "id": "B",
+        "text": "HTML"
+      },
+      {
+        "id": "C",
+        "text": "DNS"
+      },
+      {
+        "id": "D",
+        "text": "CSS"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "HTML describes page content and structure.",
+    "sources": [
+      {
+        "title": "MDN – How the web works",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-081",
+    "category": "General Knowledge",
+    "subcategory": "Technology",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which technology is primarily used to style web page content?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SQL"
+      },
+      {
+        "id": "B",
+        "text": "HTML"
+      },
+      {
+        "id": "C",
+        "text": "CSS"
+      },
+      {
+        "id": "D",
+        "text": "HTTP"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "CSS controls visual presentation.",
+    "sources": [
+      {
+        "title": "MDN – How the web works",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-082",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is 12 multiplied by 8?",
+    "options": [
+      {
+        "id": "A",
+        "text": "108"
+      },
+      {
+        "id": "B",
+        "text": "96"
+      },
+      {
+        "id": "C",
+        "text": "84"
+      },
+      {
+        "id": "D",
+        "text": "88"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "12 × 8 = 96.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-083",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is 25% of 80?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "25"
+      },
+      {
+        "id": "C",
+        "text": "20"
+      },
+      {
+        "id": "D",
+        "text": "40"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "80 ÷ 4 = 20.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-084",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is the square root of 144?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "11"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "12 × 12 = 144.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-085",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the next term in the arithmetic sequence 3, 7, 11, 15?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "19"
+      },
+      {
+        "id": "C",
+        "text": "17"
+      },
+      {
+        "id": "D",
+        "text": "21"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Each term increases by four.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-086",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the perimeter of a rectangle measuring 8 cm by 5 cm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "26 cm"
+      },
+      {
+        "id": "B",
+        "text": "30 cm"
+      },
+      {
+        "id": "C",
+        "text": "40 cm"
+      },
+      {
+        "id": "D",
+        "text": "13 cm"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "2 × (8 + 5) = 26 cm.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-087",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the mean of 6, 8, 10 and 12?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "(6 + 8 + 10 + 12) ÷ 4 = 9.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-088",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "If 3x + 5 = 20, what is x?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Subtract five, then divide by three.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-089",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is the decimal value of the binary number 10110?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "22"
+      },
+      {
+        "id": "D",
+        "text": "26"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "16 + 4 + 2 = 22.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-090",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the probability of rolling a 6 on a fair six-sided die?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2/3"
+      },
+      {
+        "id": "B",
+        "text": "1/6"
+      },
+      {
+        "id": "C",
+        "text": "1/3"
+      },
+      {
+        "id": "D",
+        "text": "1/2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "One of six equally likely outcomes is a six.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-091",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is the least common multiple of 12 and 18?",
+    "options": [
+      {
+        "id": "A",
+        "text": "72"
+      },
+      {
+        "id": "B",
+        "text": "36"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "54"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "36 is the smallest positive multiple of both 12 and 18.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-092",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is 2 raised to the power of 7?",
+    "options": [
+      {
+        "id": "A",
+        "text": "256"
+      },
+      {
+        "id": "B",
+        "text": "64"
+      },
+      {
+        "id": "C",
+        "text": "49"
+      },
+      {
+        "id": "D",
+        "text": "128"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Multiplying seven factors of 2 gives 128.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-093",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is 15% of 200?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30"
+      },
+      {
+        "id": "B",
+        "text": "25"
+      },
+      {
+        "id": "C",
+        "text": "35"
+      },
+      {
+        "id": "D",
+        "text": "20"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "200 × 0.15 = 30.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-094",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many degrees are in a right angle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "180"
+      },
+      {
+        "id": "B",
+        "text": "45"
+      },
+      {
+        "id": "C",
+        "text": "90"
+      },
+      {
+        "id": "D",
+        "text": "360"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A right angle is 90 degrees by definition.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-095",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the area of a triangle with base 10 cm and perpendicular height 6 cm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 cm²"
+      },
+      {
+        "id": "B",
+        "text": "40 cm²"
+      },
+      {
+        "id": "C",
+        "text": "16 cm²"
+      },
+      {
+        "id": "D",
+        "text": "60 cm²"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Half of 10 × 6 is 30 square centimetres.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-096",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is 3/4 plus 2/3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5/12"
+      },
+      {
+        "id": "B",
+        "text": "5/7"
+      },
+      {
+        "id": "C",
+        "text": "13/12"
+      },
+      {
+        "id": "D",
+        "text": "17/12"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "9/12 + 8/12 = 17/12.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-097",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the median of 2, 5, 9, 11 and 20?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "11"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The middle value of the ordered list is nine.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-098",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "What is the greatest common divisor of 48 and 60?",
+    "options": [
+      {
+        "id": "A",
+        "text": "24"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "12 is the greatest positive integer dividing both numbers.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-099",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What is 0.5 expressed as a percentage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "500%"
+      },
+      {
+        "id": "B",
+        "text": "5%"
+      },
+      {
+        "id": "C",
+        "text": "0.5%"
+      },
+      {
+        "id": "D",
+        "text": "50%"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Multiply a decimal by 100 to obtain its percentage.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "GK-100",
+    "category": "General Knowledge",
+    "subcategory": "Math & logic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What is the sum of the interior angles of a triangle in Euclidean geometry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "270°"
+      },
+      {
+        "id": "B",
+        "text": "90°"
+      },
+      {
+        "id": "C",
+        "text": "180°"
+      },
+      {
+        "id": "D",
+        "text": "360°"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The angles of a Euclidean triangle sum to 180 degrees.",
+    "sources": [
+      {
+        "title": "Direct calculation or mathematical definition",
+        "url": null,
+        "evidenceType": "mathematical_check"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  }
+]

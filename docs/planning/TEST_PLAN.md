@@ -1,0 +1,35 @@
+# QuizArena v0.1 test plan
+
+## Requirement matrix
+
+| Requirements | Coverage and acceptance |
+|---|---|
+| M01, M02 · F01, F02, F18 | Browser onboarding from fresh storage and returning load, trimmed nickname boundaries/control characters, six avatars, skip/back, temporary play acceptance, actual starting XP, sidebar vs tabs, direct-route recovery and focus after navigation |
+| M03, M15 · F03, F17 | Unit schema tests for IDs, options, keys, nullable computation sources, version/status, bad data, derived-copy drift and CSV parity. Artifact integration uses uniquely identifiable pending and approved fixture items; strict public gate fails on missing approval/count/pool, no pending strings or keys in public bundles, separate preview data and browser storage, no URL/query override |
+| M04 · F04, F05 | Unit sampling without replacement, recent preference/fallback, seeded choice shuffle, configured length and zero/short pools. E2E sessions in both categories, timed/untimed feedback, 0 points for timeout/wrong, 100 correct, manual Next, source, 20-hard unavailable |
+| M05, M06 · F06–F08 | Exact 3,000/15,000/3,000 ms boundaries, early closure only after both submit, seven shared questions, hidden bot choice, an accepted answer at 14,999 ms, rejected at 15,000 ms, duplicate and stale callbacks, score rounding, two tie-breakers and draw. A 7-correct human at 700 beats a 6-correct Master at 702 |
+| M07 · F09 | Seeded per-tier/timing/difficulty distributions with fixed sample size and tolerance, deterministic replay, bot answer invariant under player choice, tier groups/shortage behavior, separate category data, rolling hold and reset on change, a stale Casual battle completed after Casual → Skilled → Casual, exact threshold and bound tests. Include valid attainable neighbors 17/21 vs 16/21 and 8/21 vs 9/21 for accuracy thresholds, and pure predicate tests at exact 80%/40% |
+| M08, M09, M13 · F10, F13, F16 | Refresh/abandon/no reward, cleanup after navigation, background resume and delayed bot resolution, retry/duplicate/concurrent distinct transactions, reset-vs-stale completion, migrations, corrupt/quota/blocked data, current/best streaks over midnight/DST/year, gap/rollback, daily bonus once, exact XP, all ten achievements unlock once and win streak reset rules |
+| M10 · F11, F12 | All practice/battle results and safe empty route; verify score/accuracy/XP from committed result. Review preserves original answer, option IDs, version, explanation and citation after updated bank; incorrect filter, timeout label, responsive wrapping and keyboard use |
+| M11, M12 · F14 | Personal filters for comparable sessions, sort correct then score then earliest completion, actual first-use empty state, deterministic separate demo, no fake online status or public rank |
+| M14 · F01, F07, F15, F18 | Keyboard-only setup/play/review/settings, label/error announcements, modal focus/Escape, aria-current for navigation, no per-second live spam, contrast and noncolor cues, mobile targets, zoom/reflow, reduced motion and untimed alternative |
+| M16 · F15, F16 | Settings reload, system theme, explicit reset, evidence links, fresh-install runbook rehearsal, documented untested devices and actual check outcomes |
+
+[Requirements and IDs](../01_MVP.md) · [Functional details](../02_PRD.md)
+
+## Reproducible checks
+
+Unit tests inject a fake monotonic clock, deterministic scheduler, fake civil-date provider and seeded RNG. Assert state/events and pending timer count; never rely on wall-clock sleeps for domain tests. For bot frequencies, use 10,000 trials per tier/difficulty for a fixed seed and a planned ±2 percentage-point tolerance, plus separate exact deterministic boundary tests. Exercise the timing permutations under advance/cancel paths and multi-round navigation. Real IndexedDB integration uses isolated browser contexts with two fresh tabs in the same context, controlled failure paths and fixture databases. E2E tests assert persisted state after reload and route flow in actual browsers; use browser clock control where supported and retain one real elapsed-time smoke. Use seeded test records only in tests and explicit demo fixtures.
+
+Phase 1 will establish `npm run lint`, `npm run typecheck`, `npm run test:unit`, `npm run test:integration`, `npm run test:e2e`, `npm run build:preview`, `npm run build` and content validation. Run relevant checks each phase. The current draft bank is expected to make the public build fail with a clear content-gate message. Verify a successful static public build separately using approved test fixtures and no preview-data leakage. Re-run affected tests and baseline flows after a fix; preserve actual expected/actual, command, environment, test counts and unresolved risks in the QA report.
+
+## Browser, accessibility and performance evidence
+
+- Capture actual static preview flows at widths 320, 390, 768, 1024 and 1440 in both themes. Include onboarding, Home, setup, active/reveal play, results, review, records, profile and settings, with representative storage/empty/invalid states and no horizontal overflow. Verify changes with viewport screenshots, focusing on legibility, hierarchy, spacing, wrapping, source links, sticky nav safe areas and visible focus.
+- Test Chromium, Firefox and WebKit if installable. Use real Android Chrome and iOS Safari when devices are available and explicitly label emulation or untested combinations. Run axe plus manual keyboard, zoom, focus order, noncolor cues, contrast, reduced motion and screen-reader spot checks where tools support them.
+- On a local static production-mode build, record build outputs and transferred JS/art sizes, then run mobile Lighthouse using a documented throttling preset with three cold runs (report median) and target a score of at least 85 where applicable. Record LCP, CLS and observed interaction timing with device/browser settings. Check console errors, network and asset load failures and assert no external requests in a completed session. Test after-load network loss if playable assets are already loaded; offline reload has its own future gate.
+- Phase QA report lists commands, expected outcomes, actual counts and failures, fixes and retests, remaining defects, screenshots and device coverage. Phase 0 only verified existing content/tooling; no app checks or screenshots exist yet.
+
+## Independent content gate
+
+For each ID, record reviewer, date, supporting passage/document locator and decision against the stem, three distractors, key and explanation. Recompute math, add a second credible source for disputed claims and revise ambiguous/status-sensitive items before approval. Re-run structural/copy/review CSV checks after changes and preserve versions. Readiness requires all 200 approved with evidence, at least seven approved questions per category for battle, twenty per category for Mixed practice, and five per advertised individual difficulty. Disable individual lengths above the eligible pool. Reject public artifacts when approval or pool readiness fails. [Question verification report](../05_QUESTION_VERIFICATION_REPORT.md)

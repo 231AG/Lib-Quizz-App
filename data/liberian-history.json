@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "LH-001",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which people are grouped with the Gola among early inhabitants of the region in Minority Rights Group's historical account?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vai"
+      },
+      {
+        "id": "B",
+        "text": "Kissi"
+      },
+      {
+        "id": "C",
+        "text": "Mandingo"
+      },
+      {
+        "id": "D",
+        "text": "Krahn"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The account identifies ancestors of the Gola and Kissi among early inhabitants.",
+    "sources": [
+      {
+        "title": "Minority Rights Group – Liberia",
+        "url": "https://minorityrights.org/country/liberia/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-002",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which of these peoples belongs to the Kruan grouping described in Liberia's early history?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mandingo"
+      },
+      {
+        "id": "B",
+        "text": "Vai"
+      },
+      {
+        "id": "C",
+        "text": "Bassa"
+      },
+      {
+        "id": "D",
+        "text": "Kissi"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Bassa is among the Kruan groups listed by Minority Rights Group.",
+    "sources": [
+      {
+        "title": "Minority Rights Group – Liberia",
+        "url": "https://minorityrights.org/country/liberia/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-003",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What name did European traders historically use for the coast of present-day Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slave Coast"
+      },
+      {
+        "id": "B",
+        "text": "Gold Coast"
+      },
+      {
+        "id": "C",
+        "text": "Ivory Coast"
+      },
+      {
+        "id": "D",
+        "text": "Grain Coast"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The coast was called the Grain Coast because of the pepper trade.",
+    "sources": [
+      {
+        "title": "US Department of State – Liberia background (2005)",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/liberia/52718.htm",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-004",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which spice gave the Grain Coast its historical name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melegueta pepper"
+      },
+      {
+        "id": "B",
+        "text": "Cinnamon"
+      },
+      {
+        "id": "C",
+        "text": "Cloves"
+      },
+      {
+        "id": "D",
+        "text": "Black pepper"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Grains of paradise, or melegueta pepper, were a traded commodity.",
+    "sources": [
+      {
+        "title": "US Department of State – Liberia background (2005)",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/liberia/52718.htm",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-005",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which European navigators established contacts with the Liberian coast in the 15th century?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dutch"
+      },
+      {
+        "id": "B",
+        "text": "British"
+      },
+      {
+        "id": "C",
+        "text": "Portuguese"
+      },
+      {
+        "id": "D",
+        "text": "Danish"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Portuguese contacts are documented from the 15th century.",
+    "sources": [
+      {
+        "title": "US Department of State – Liberia background (2005)",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/liberia/52718.htm",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-006",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which European power established trading posts on the Grain Coast in 1663?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Britain"
+      },
+      {
+        "id": "B",
+        "text": "France"
+      },
+      {
+        "id": "C",
+        "text": "Portugal"
+      },
+      {
+        "id": "D",
+        "text": "Spain"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "British traders established posts in 1663.",
+    "sources": [
+      {
+        "title": "US Department of State – Liberia background (2005)",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/liberia/52718.htm",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-007",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which European traders destroyed British posts on the Grain Coast in 1664?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Portuguese"
+      },
+      {
+        "id": "B",
+        "text": "Dutch"
+      },
+      {
+        "id": "C",
+        "text": "French"
+      },
+      {
+        "id": "D",
+        "text": "Spanish"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The Dutch destroyed the British posts the following year.",
+    "sources": [
+      {
+        "title": "US Department of State – Liberia background (2005)",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/liberia/52718.htm",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-008",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which of these is an indigenous language of Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amharic"
+      },
+      {
+        "id": "B",
+        "text": "Kpelle"
+      },
+      {
+        "id": "C",
+        "text": "Zulu"
+      },
+      {
+        "id": "D",
+        "text": "Somali"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Kpelle is among the languages spoken in Liberia.",
+    "sources": [
+      {
+        "title": "Library of Congress – Liberia resource guide",
+        "url": "https://guides.loc.gov/liberia-country-guide",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-009",
+    "category": "Liberian History",
+    "subcategory": "Early history",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which of these peoples is described as arriving from the north alongside the Vai in the 17th century?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kru"
+      },
+      {
+        "id": "B",
+        "text": "Mandingo"
+      },
+      {
+        "id": "C",
+        "text": "Dei"
+      },
+      {
+        "id": "D",
+        "text": "Bassa"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Minority Rights Group associates the Vai and Mandingo with this migration period.",
+    "sources": [
+      {
+        "title": "Minority Rights Group – Liberia",
+        "url": "https://minorityrights.org/country/liberia/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-010",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does ACS stand for in the history of Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "African Community Secretariat"
+      },
+      {
+        "id": "B",
+        "text": "African Colonial Service"
+      },
+      {
+        "id": "C",
+        "text": "American Colonization Society"
+      },
+      {
+        "id": "D",
+        "text": "American Coastal Society"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The ACS promoted resettlement of free Black Americans in Africa.",
+    "sources": [
+      {
+        "title": "US Office of the Historian – Founding of Liberia",
+        "url": "https://history.state.gov/milestones/1830-1860/liberia",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-011",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year was the American Colonization Society founded?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1822"
+      },
+      {
+        "id": "B",
+        "text": "1816"
+      },
+      {
+        "id": "C",
+        "text": "1804"
+      },
+      {
+        "id": "D",
+        "text": "1838"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The society was established in 1816.",
+    "sources": [
+      {
+        "title": "US Office of the Historian – Founding of Liberia",
+        "url": "https://history.state.gov/milestones/1830-1860/liberia",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-012",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which Presbyterian minister helped found the American Colonization Society?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Robert Finley"
+      },
+      {
+        "id": "B",
+        "text": "Lott Carey"
+      },
+      {
+        "id": "C",
+        "text": "Elijah Johnson"
+      },
+      {
+        "id": "D",
+        "text": "Ralph Randolph Gurley"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Robert Finley was a founding figure in the ACS.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-013",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What was the name of the ship that left New York with settlers in February 1820?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Victoria"
+      },
+      {
+        "id": "B",
+        "text": "Amistad"
+      },
+      {
+        "id": "C",
+        "text": "Mayflower"
+      },
+      {
+        "id": "D",
+        "text": "Elizabeth"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The Elizabeth sailed in February 1820.",
+    "sources": [
+      {
+        "title": "PBS Global Connections – Liberia timeline",
+        "url": "https://www.pbs.org/wgbh/globalconnections/liberia/timeline/time2.html",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-014",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "At which cape did settlers establish a colony in 1822?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cape Mount"
+      },
+      {
+        "id": "B",
+        "text": "Cape Mesurado"
+      },
+      {
+        "id": "C",
+        "text": "Cape Palmas"
+      },
+      {
+        "id": "D",
+        "text": "Cape Verde"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The settlement at Cape Mesurado became the nucleus of Monrovia.",
+    "sources": [
+      {
+        "title": "Library of Congress – Liberia map collection finding aid",
+        "url": "https://findingaids.loc.gov/repositories/7/resources/633",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-015",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Monrovia was named in honor of which American president?",
+    "options": [
+      {
+        "id": "A",
+        "text": "James Monroe"
+      },
+      {
+        "id": "B",
+        "text": "Thomas Jefferson"
+      },
+      {
+        "id": "C",
+        "text": "John Adams"
+      },
+      {
+        "id": "D",
+        "text": "James Madison"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The capital's name honors James Monroe.",
+    "sources": [
+      {
+        "title": "OHCHR-hosted report – Liberia background",
+        "url": "https://docstore.ohchr.org/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-016",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In what year were most of the early settlements consolidated into one organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1857"
+      },
+      {
+        "id": "B",
+        "text": "1820"
+      },
+      {
+        "id": "C",
+        "text": "1838"
+      },
+      {
+        "id": "D",
+        "text": "1847"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Most settlements combined in 1838.",
+    "sources": [
+      {
+        "title": "US Office of the Historian – Founding of Liberia",
+        "url": "https://history.state.gov/milestones/1830-1860/liberia",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-017",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "By which year was the territory officially called Liberia, according to the Library of Congress map collection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1838"
+      },
+      {
+        "id": "B",
+        "text": "1824"
+      },
+      {
+        "id": "C",
+        "text": "1816"
+      },
+      {
+        "id": "D",
+        "text": "1847"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The map collection describes the territory as officially named Liberia by 1824.",
+    "sources": [
+      {
+        "title": "Library of Congress – Liberia map collection finding aid",
+        "url": "https://findingaids.loc.gov/repositories/7/resources/633",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-018",
+    "category": "Liberian History",
+    "subcategory": "Settlement",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who became the first African American governor of the Commonwealth of Liberia in 1842?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "B",
+        "text": "Edward James Roye"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "D",
+        "text": "Daniel Bashiel Warner"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Roberts became governor before independence.",
+    "sources": [
+      {
+        "title": "PBS Global Connections – Liberia timeline",
+        "url": "https://www.pbs.org/wgbh/globalconnections/liberia/timeline/time2.html",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-019",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "On which date did Liberia declare independence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "August 24, 1847"
+      },
+      {
+        "id": "B",
+        "text": "January 6, 1847"
+      },
+      {
+        "id": "C",
+        "text": "April 12, 1847"
+      },
+      {
+        "id": "D",
+        "text": "July 26, 1847"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "July 26 marks the declaration of independence.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-020",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who was Liberia's first president?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "B",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "C",
+        "text": "Daniel Bashiel Warner"
+      },
+      {
+        "id": "D",
+        "text": "William Tubman"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Roberts was the first president of the new republic.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-021",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which month was Joseph Jenkins Roberts elected president in 1847?",
+    "options": [
+      {
+        "id": "A",
+        "text": "July"
+      },
+      {
+        "id": "B",
+        "text": "December"
+      },
+      {
+        "id": "C",
+        "text": "October"
+      },
+      {
+        "id": "D",
+        "text": "August"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The first presidential election took place in October 1847.",
+    "sources": [
+      {
+        "title": "PBS Global Connections – Liberia timeline",
+        "url": "https://www.pbs.org/wgbh/globalconnections/liberia/timeline/time2.html",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-022",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year did J. J. Roberts begin his first presidential administration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1847"
+      },
+      {
+        "id": "B",
+        "text": "1862"
+      },
+      {
+        "id": "C",
+        "text": "1856"
+      },
+      {
+        "id": "D",
+        "text": "1848"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "His first administration began in 1848, after the 1847 election.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-023",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year did the United States establish diplomatic relations with Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1847"
+      },
+      {
+        "id": "B",
+        "text": "1870"
+      },
+      {
+        "id": "C",
+        "text": "1857"
+      },
+      {
+        "id": "D",
+        "text": "1862"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Formal US diplomatic relations began in 1862.",
+    "sources": [
+      {
+        "title": "US Office of the Historian – Founding of Liberia",
+        "url": "https://history.state.gov/milestones/1830-1860/liberia",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-024",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country's governmental model influenced the early Liberian republic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "United States"
+      },
+      {
+        "id": "B",
+        "text": "France"
+      },
+      {
+        "id": "C",
+        "text": "Portugal"
+      },
+      {
+        "id": "D",
+        "text": "Spain"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The early constitution and government drew heavily on the US model.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-025",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which separate colony declared independence in 1854 before joining Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Montserrado"
+      },
+      {
+        "id": "B",
+        "text": "Maryland"
+      },
+      {
+        "id": "C",
+        "text": "Bassa Cove"
+      },
+      {
+        "id": "D",
+        "text": "New Georgia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Maryland became separately independent before incorporation into Liberia.",
+    "sources": [
+      {
+        "title": "Library of Congress – Maryland in Liberia",
+        "url": "https://blogs.loc.gov/law/2021/03/the-constitution-of-the-colony-of-maryland-in-liberia/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-026",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year did Maryland join the Republic of Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1847"
+      },
+      {
+        "id": "B",
+        "text": "1870"
+      },
+      {
+        "id": "C",
+        "text": "1857"
+      },
+      {
+        "id": "D",
+        "text": "1862"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Maryland joined the republic in 1857.",
+    "sources": [
+      {
+        "title": "Library of Congress – Maryland in Liberia",
+        "url": "https://blogs.loc.gov/law/2021/03/the-constitution-of-the-colony-of-maryland-in-liberia/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-027",
+    "category": "Liberian History",
+    "subcategory": "Independence",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which organization administered the Commonwealth before Liberia became independent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "American Colonization Society"
+      },
+      {
+        "id": "B",
+        "text": "League of Nations"
+      },
+      {
+        "id": "C",
+        "text": "African Union"
+      },
+      {
+        "id": "D",
+        "text": "United Nations"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The ACS governed the commonwealth before 1847.",
+    "sources": [
+      {
+        "title": "Library of Congress – Liberia map collection finding aid",
+        "url": "https://findingaids.loc.gov/repositories/7/resources/633",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-028",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who succeeded J. J. Roberts in 1856?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "B",
+        "text": "Edward James Roye"
+      },
+      {
+        "id": "C",
+        "text": "James Spriggs Payne"
+      },
+      {
+        "id": "D",
+        "text": "Daniel Bashiel Warner"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Benson took office after Roberts's first administration.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-029",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who succeeded Stephen Allen Benson in 1864?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "B",
+        "text": "James Spriggs Payne"
+      },
+      {
+        "id": "C",
+        "text": "Edward James Roye"
+      },
+      {
+        "id": "D",
+        "text": "Daniel Bashiel Warner"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Warner followed Benson in 1864.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-030",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which president began his first administration in 1868?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edward James Roye"
+      },
+      {
+        "id": "B",
+        "text": "Anthony Gardiner"
+      },
+      {
+        "id": "C",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "D",
+        "text": "James Spriggs Payne"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Payne served his first presidency from 1868 to 1870.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-031",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which Liberian president was removed from office in 1871?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edward James Roye"
+      },
+      {
+        "id": "B",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "D",
+        "text": "Daniel Bashiel Warner"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Roye's presidency ended in 1871.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-032",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who completed Edward James Roye's term after his removal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "James Spriggs Payne"
+      },
+      {
+        "id": "B",
+        "text": "Alfred Francis Russell"
+      },
+      {
+        "id": "C",
+        "text": "James Skivring Smith"
+      },
+      {
+        "id": "D",
+        "text": "Anthony William Gardiner"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Vice President Smith completed the term.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-033",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which former president returned to office in 1872?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daniel Bashiel Warner"
+      },
+      {
+        "id": "B",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "D",
+        "text": "Edward James Roye"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Roberts served again from 1872 to 1876.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-034",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which president returned to office in 1876 for a second administration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "B",
+        "text": "Anthony Gardiner"
+      },
+      {
+        "id": "C",
+        "text": "James Spriggs Payne"
+      },
+      {
+        "id": "D",
+        "text": "Arthur Barclay"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Payne's second administration began in 1876.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-035",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which president resigned in 1883?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hilary R. W. Johnson"
+      },
+      {
+        "id": "B",
+        "text": "Anthony William Gardiner"
+      },
+      {
+        "id": "C",
+        "text": "Joseph James Cheeseman"
+      },
+      {
+        "id": "D",
+        "text": "Daniel Edward Howard"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Gardiner left office in 1883.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-036",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who completed Anthony Gardiner's presidential term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William David Coleman"
+      },
+      {
+        "id": "B",
+        "text": "James Skivring Smith"
+      },
+      {
+        "id": "C",
+        "text": "Alfred Francis Russell"
+      },
+      {
+        "id": "D",
+        "text": "Garretson Wilmot Gibson"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Vice President Russell served in 1883–1884.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-037",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who was the first Liberian president born in Africa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stephen Allen Benson"
+      },
+      {
+        "id": "B",
+        "text": "Hilary Richard Wright Johnson"
+      },
+      {
+        "id": "C",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "D",
+        "text": "Joseph Jenkins Roberts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Johnson, born in Liberia, began his presidency in 1884.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-038",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which president died in office in 1896?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "B",
+        "text": "Garretson Wilmot Gibson"
+      },
+      {
+        "id": "C",
+        "text": "Joseph James Cheeseman"
+      },
+      {
+        "id": "D",
+        "text": "William David Coleman"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Cheeseman died while serving as president.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-039",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who completed Joseph James Cheeseman's term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daniel Edward Howard"
+      },
+      {
+        "id": "B",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "C",
+        "text": "Alfred Francis Russell"
+      },
+      {
+        "id": "D",
+        "text": "William David Coleman"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Coleman succeeded Cheeseman in 1896.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-040",
+    "category": "Liberian History",
+    "subcategory": "Early republic",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who succeeded William David Coleman in 1900?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daniel Edward Howard"
+      },
+      {
+        "id": "B",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "C",
+        "text": "Garretson Wilmot Gibson"
+      },
+      {
+        "id": "D",
+        "text": "Charles D. B. King"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Gibson took office in 1900.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-041",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which Liberian president was born in Barbados?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Samuel Doe"
+      },
+      {
+        "id": "B",
+        "text": "William Tubman"
+      },
+      {
+        "id": "C",
+        "text": "Edwin Barclay"
+      },
+      {
+        "id": "D",
+        "text": "Arthur Barclay"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Arthur Barclay was born in Bridgetown, Barbados.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-042",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Who served as president from 1912 to 1920?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Charles D. B. King"
+      },
+      {
+        "id": "B",
+        "text": "Daniel Edward Howard"
+      },
+      {
+        "id": "C",
+        "text": "Arthur Barclay"
+      },
+      {
+        "id": "D",
+        "text": "Edwin Barclay"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Howard's administration preceded King's.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-043",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which president resigned in 1930?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William Tubman"
+      },
+      {
+        "id": "B",
+        "text": "Edwin Barclay"
+      },
+      {
+        "id": "C",
+        "text": "Daniel Edward Howard"
+      },
+      {
+        "id": "D",
+        "text": "Charles D. B. King"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "King resigned in 1930.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-044",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who succeeded Charles D. B. King in 1930?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William Tolbert"
+      },
+      {
+        "id": "B",
+        "text": "Edwin Barclay"
+      },
+      {
+        "id": "C",
+        "text": "William Tubman"
+      },
+      {
+        "id": "D",
+        "text": "Arthur Barclay"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Edwin Barclay completed King's term and remained president until 1944.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-045",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who was Liberia's longest-serving president?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William V. S. Tubman"
+      },
+      {
+        "id": "B",
+        "text": "Edwin Barclay"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Jenkins Roberts"
+      },
+      {
+        "id": "D",
+        "text": "William R. Tolbert"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Tubman served from 1944 to 1971.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-046",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which city was William V. S. Tubman born?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zwedru"
+      },
+      {
+        "id": "B",
+        "text": "Gbarnga"
+      },
+      {
+        "id": "C",
+        "text": "Harper"
+      },
+      {
+        "id": "D",
+        "text": "Buchanan"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Tubman was born in Harper, Maryland County.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-047",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year did William Tubman's presidency begin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1930"
+      },
+      {
+        "id": "B",
+        "text": "1944"
+      },
+      {
+        "id": "C",
+        "text": "1951"
+      },
+      {
+        "id": "D",
+        "text": "1971"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Tubman took office in 1944.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-048",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who succeeded William Tubman in 1971?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Samuel Doe"
+      },
+      {
+        "id": "B",
+        "text": "Charles D. B. King"
+      },
+      {
+        "id": "C",
+        "text": "William R. Tolbert Jr."
+      },
+      {
+        "id": "D",
+        "text": "Edwin Barclay"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Tolbert succeeded Tubman in 1971.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-049",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which town was William R. Tolbert Jr. born?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bensonville"
+      },
+      {
+        "id": "B",
+        "text": "Harper"
+      },
+      {
+        "id": "C",
+        "text": "Tuzon"
+      },
+      {
+        "id": "D",
+        "text": "Brewerville"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Tolbert was born in Bensonville, Montserrado County.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-050",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which party dominated Liberian politics for much of the period before 1980?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liberty Party"
+      },
+      {
+        "id": "B",
+        "text": "Unity Party"
+      },
+      {
+        "id": "C",
+        "text": "National Patriotic Party"
+      },
+      {
+        "id": "D",
+        "text": "True Whig Party"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The True Whig Party dominated politics for much of the First Republic, not its entire existence.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-051",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What was a major mineral export of Liberia before the civil wars?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tin"
+      },
+      {
+        "id": "B",
+        "text": "Uranium"
+      },
+      {
+        "id": "C",
+        "text": "Bauxite"
+      },
+      {
+        "id": "D",
+        "text": "Iron ore"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Iron ore was a major source of export earnings.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-052",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which crop became central to Liberia's rubber industry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oil palm"
+      },
+      {
+        "id": "B",
+        "text": "Rubber tree"
+      },
+      {
+        "id": "C",
+        "text": "Coffee"
+      },
+      {
+        "id": "D",
+        "text": "Cocoa"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Rubber is produced from the latex of rubber trees.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-053",
+    "category": "Liberian History",
+    "subcategory": "20th century",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year did Liberia become a founding member of the United Nations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1963"
+      },
+      {
+        "id": "B",
+        "text": "1957"
+      },
+      {
+        "id": "C",
+        "text": "1975"
+      },
+      {
+        "id": "D",
+        "text": "1945"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Liberia was among the original UN members in 1945.",
+    "sources": [
+      {
+        "title": "United Nations – Founding members",
+        "url": "https://research.un.org/en/unmembers/founders",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-054",
+    "category": "Liberian History",
+    "subcategory": "Institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What was the original name of the University of Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liberia College"
+      },
+      {
+        "id": "B",
+        "text": "Cape Mesurado College"
+      },
+      {
+        "id": "C",
+        "text": "National College of Liberia"
+      },
+      {
+        "id": "D",
+        "text": "Monrovia College"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The institution began as Liberia College.",
+    "sources": [
+      {
+        "title": "University of Liberia – History",
+        "url": "https://ul.edu.lr/new/history/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-055",
+    "category": "Liberian History",
+    "subcategory": "Institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In what year did Liberia College become the University of Liberia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1944"
+      },
+      {
+        "id": "B",
+        "text": "1951"
+      },
+      {
+        "id": "C",
+        "text": "1963"
+      },
+      {
+        "id": "D",
+        "text": "1862"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The college achieved university status in 1951.",
+    "sources": [
+      {
+        "title": "University of Liberia – History",
+        "url": "https://ul.edu.lr/new/history/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-056",
+    "category": "Liberian History",
+    "subcategory": "Institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which regional organization was formed to promote economic cooperation around the Mano River?",
+    "options": [
+      {
+        "id": "A",
+        "text": "African Union"
+      },
+      {
+        "id": "B",
+        "text": "East African Community"
+      },
+      {
+        "id": "C",
+        "text": "Mano River Union"
+      },
+      {
+        "id": "D",
+        "text": "Southern African Development Community"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The MRU promotes regional integration.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-057",
+    "category": "Liberian History",
+    "subcategory": "Institutions",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which country joined Liberia and Sierra Leone in the Mano River Union before the civil war period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ghana"
+      },
+      {
+        "id": "B",
+        "text": "Guinea"
+      },
+      {
+        "id": "C",
+        "text": "Senegal"
+      },
+      {
+        "id": "D",
+        "text": "Nigeria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Guinea joined the regional grouping.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-058",
+    "category": "Liberian History",
+    "subcategory": "Institutions",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does ECOWAS stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Economic Council of Western African Societies"
+      },
+      {
+        "id": "B",
+        "text": "Economic Commission of World African States"
+      },
+      {
+        "id": "C",
+        "text": "East Coast Organization of African States"
+      },
+      {
+        "id": "D",
+        "text": "Economic Community of West African States"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "ECOWAS is a West African regional organization.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-059",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year did a military coup end Liberia's First Republic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1985"
+      },
+      {
+        "id": "B",
+        "text": "1971"
+      },
+      {
+        "id": "C",
+        "text": "1980"
+      },
+      {
+        "id": "D",
+        "text": "1989"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The military coup took place in April 1980.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-060",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who led the government that emerged from the 1980 coup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Samuel K. Doe"
+      },
+      {
+        "id": "B",
+        "text": "William Tolbert"
+      },
+      {
+        "id": "C",
+        "text": "Charles Taylor"
+      },
+      {
+        "id": "D",
+        "text": "Amos Sawyer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Doe led the new military government.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-061",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What was the name of the military governing council formed in 1980?",
+    "options": [
+      {
+        "id": "A",
+        "text": "National Transitional Government"
+      },
+      {
+        "id": "B",
+        "text": "Interim Government of National Unity"
+      },
+      {
+        "id": "C",
+        "text": "National Elections Commission"
+      },
+      {
+        "id": "D",
+        "text": "People's Redemption Council"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The PRC was formed after the coup.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-062",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which year were presidential elections held under Samuel Doe's government before the 1986 constitution took effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1985"
+      },
+      {
+        "id": "B",
+        "text": "1980"
+      },
+      {
+        "id": "C",
+        "text": "1989"
+      },
+      {
+        "id": "D",
+        "text": "1997"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The election was held in October 1985 and its credibility was disputed.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-063",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year did Liberia's first civil war begin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1989"
+      },
+      {
+        "id": "B",
+        "text": "1997"
+      },
+      {
+        "id": "C",
+        "text": "1980"
+      },
+      {
+        "id": "D",
+        "text": "2003"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The first civil war began in 1989.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-064",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who headed the Interim Government of National Unity beginning in 1990?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ruth Perry"
+      },
+      {
+        "id": "B",
+        "text": "Gyude Bryant"
+      },
+      {
+        "id": "C",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "D",
+        "text": "Moses Blah"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Sawyer led the interim administration during the early 1990s.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-065",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which woman chaired Liberia's Council of State immediately before the 1997 elections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ruth Perry"
+      },
+      {
+        "id": "B",
+        "text": "Leymah Gbowee"
+      },
+      {
+        "id": "C",
+        "text": "Angie Brooks"
+      },
+      {
+        "id": "D",
+        "text": "Ellen Johnson Sirleaf"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Perry held the transitional leadership role in 1996–1997.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-066",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who won Liberia's 1997 presidential election?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "B",
+        "text": "Charles Taylor"
+      },
+      {
+        "id": "C",
+        "text": "George Weah"
+      },
+      {
+        "id": "D",
+        "text": "Samuel Doe"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Taylor became president following the 1997 election.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-067",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who succeeded Charles Taylor as president in August 2003?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moses Blah"
+      },
+      {
+        "id": "B",
+        "text": "Gyude Bryant"
+      },
+      {
+        "id": "C",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "D",
+        "text": "George Weah"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Vice President Blah briefly succeeded Taylor.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-068",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year was the Comprehensive Peace Agreement signed to end the second civil war?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1997"
+      },
+      {
+        "id": "B",
+        "text": "2005"
+      },
+      {
+        "id": "C",
+        "text": "2003"
+      },
+      {
+        "id": "D",
+        "text": "2018"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The agreement was signed in August 2003.",
+    "sources": [
+      {
+        "title": "United Nations – Story of UNMIL",
+        "url": "https://unmil.unmissions.org/en/node/1314",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-069",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which month was the 2003 Comprehensive Peace Agreement signed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "January"
+      },
+      {
+        "id": "B",
+        "text": "August"
+      },
+      {
+        "id": "C",
+        "text": "November"
+      },
+      {
+        "id": "D",
+        "text": "March"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The August agreement enabled a transition toward peace.",
+    "sources": [
+      {
+        "title": "United Nations – Story of UNMIL",
+        "url": "https://unmil.unmissions.org/en/node/1314",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-070",
+    "category": "Liberian History",
+    "subcategory": "1980–2003",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "In which country was the 2003 Comprehensive Peace Agreement signed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Senegal"
+      },
+      {
+        "id": "B",
+        "text": "Ghana"
+      },
+      {
+        "id": "C",
+        "text": "Guinea"
+      },
+      {
+        "id": "D",
+        "text": "Nigeria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The peace agreement was signed in Accra, Ghana.",
+    "sources": [
+      {
+        "title": "United Nations – Story of UNMIL",
+        "url": "https://unmil.unmissions.org/en/node/1314",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-071",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who chaired the National Transitional Government of Liberia from 2003 to 2006?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "B",
+        "text": "Moses Blah"
+      },
+      {
+        "id": "C",
+        "text": "Ruth Perry"
+      },
+      {
+        "id": "D",
+        "text": "Charles Gyude Bryant"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Bryant led the postwar transitional government.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-072",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What does UNMIL stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "United Nations Mission in Liberia"
+      },
+      {
+        "id": "B",
+        "text": "Union of National Militias in Liberia"
+      },
+      {
+        "id": "C",
+        "text": "United Nations Ministry in Liberia"
+      },
+      {
+        "id": "D",
+        "text": "United Nations Maritime Institute of Liberia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "UNMIL was the UN peacekeeping mission in Liberia.",
+    "sources": [
+      {
+        "title": "United Nations – Story of UNMIL",
+        "url": "https://unmil.unmissions.org/en/node/1314",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-073",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "Which Security Council resolution established UNMIL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "242"
+      },
+      {
+        "id": "B",
+        "text": "1325"
+      },
+      {
+        "id": "C",
+        "text": "1973"
+      },
+      {
+        "id": "D",
+        "text": "1509"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Resolution 1509 was adopted in September 2003.",
+    "sources": [
+      {
+        "title": "United Nations Digital Library – Resolution 1509",
+        "url": "https://digitallibrary.un.org/record/502506?ln=en",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-074",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year did UNMIL conclude its mandate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2024"
+      },
+      {
+        "id": "B",
+        "text": "2003"
+      },
+      {
+        "id": "C",
+        "text": "2018"
+      },
+      {
+        "id": "D",
+        "text": "2011"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The mission ended on March 30, 2018.",
+    "sources": [
+      {
+        "title": "United Nations – Story of UNMIL",
+        "url": "https://unmil.unmissions.org/en/node/1314",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-075",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who became Liberia's first elected female president?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ruth Perry"
+      },
+      {
+        "id": "B",
+        "text": "Angie Brooks"
+      },
+      {
+        "id": "C",
+        "text": "Leymah Gbowee"
+      },
+      {
+        "id": "D",
+        "text": "Ellen Johnson Sirleaf"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Sirleaf won the 2005 presidential election and took office in 2006.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-076",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who was Ellen Johnson Sirleaf's opponent in the 2005 presidential runoff?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joseph Boakai"
+      },
+      {
+        "id": "B",
+        "text": "Winston Tubman"
+      },
+      {
+        "id": "C",
+        "text": "Charles Taylor"
+      },
+      {
+        "id": "D",
+        "text": "George Weah"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Sirleaf defeated Weah in the runoff.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-077",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Who was Ellen Johnson Sirleaf's opponent in the 2011 presidential runoff?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Winston Tubman"
+      },
+      {
+        "id": "B",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Boakai"
+      },
+      {
+        "id": "D",
+        "text": "George Weah"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The 2011 runoff was between Sirleaf and Winston Tubman.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-078",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year did Ellen Johnson Sirleaf receive the Nobel Peace Prize?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2011"
+      },
+      {
+        "id": "B",
+        "text": "2020"
+      },
+      {
+        "id": "C",
+        "text": "2005"
+      },
+      {
+        "id": "D",
+        "text": "2018"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Sirleaf shared the 2011 peace prize.",
+    "sources": [
+      {
+        "title": "Nobel Prize – Peace prize facts",
+        "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-079",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which Liberian peace activist shared the 2011 Nobel Peace Prize with Ellen Johnson Sirleaf?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ruth Perry"
+      },
+      {
+        "id": "B",
+        "text": "Angie Brooks"
+      },
+      {
+        "id": "C",
+        "text": "Leymah Gbowee"
+      },
+      {
+        "id": "D",
+        "text": "Jewel Howard-Taylor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Gbowee was one of the three 2011 laureates.",
+    "sources": [
+      {
+        "title": "Nobel Prize – Peace prize facts",
+        "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-080",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Which non-Liberian laureate shared the 2011 Nobel Peace Prize with Sirleaf and Gbowee?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shirin Ebadi"
+      },
+      {
+        "id": "B",
+        "text": "Malala Yousafzai"
+      },
+      {
+        "id": "C",
+        "text": "Tawakkol Karman"
+      },
+      {
+        "id": "D",
+        "text": "Wangari Maathai"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Karman of Yemen was the third 2011 laureate.",
+    "sources": [
+      {
+        "title": "Nobel Prize – Peace prize facts",
+        "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/",
+        "evidenceType": "reference_to_recheck"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-081",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who succeeded Ellen Johnson Sirleaf as president in January 2018?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gyude Bryant"
+      },
+      {
+        "id": "B",
+        "text": "Joseph Boakai"
+      },
+      {
+        "id": "C",
+        "text": "Moses Blah"
+      },
+      {
+        "id": "D",
+        "text": "George Weah"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Weah was inaugurated in January 2018.",
+    "sources": [
+      {
+        "title": "Liberia Past and Present – Presidential chronology",
+        "url": "https://archives.liberiapastandpresent.org/Presidents%204.htm",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-082",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Who was inaugurated as Liberia's 26th president in January 2024?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amos Sawyer"
+      },
+      {
+        "id": "B",
+        "text": "Joseph Nyuma Boakai"
+      },
+      {
+        "id": "C",
+        "text": "George Weah"
+      },
+      {
+        "id": "D",
+        "text": "Charles Taylor"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Boakai took the presidential oath in January 2024.",
+    "sources": [
+      {
+        "title": "Executive Mansion – 2024 inauguration",
+        "url": "https://www.emansion.gov.lr/index.php/media/press-release/h-e-joseph-nyuma-boakai-sworn-liberias-26th-president",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-083",
+    "category": "Liberian History",
+    "subcategory": "Postwar",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under which president did Joseph Boakai serve as vice president?",
+    "options": [
+      {
+        "id": "A",
+        "text": "George Weah"
+      },
+      {
+        "id": "B",
+        "text": "Charles Taylor"
+      },
+      {
+        "id": "C",
+        "text": "Ellen Johnson Sirleaf"
+      },
+      {
+        "id": "D",
+        "text": "William Tolbert"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Boakai served as vice president in Sirleaf's administration.",
+    "sources": [
+      {
+        "title": "Executive Mansion – President biography",
+        "url": "https://www.emansion.gov.lr/senior-management/president",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-084",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "On what date is Liberia's National Flag Day observed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "July 26"
+      },
+      {
+        "id": "B",
+        "text": "April 12"
+      },
+      {
+        "id": "C",
+        "text": "January 6"
+      },
+      {
+        "id": "D",
+        "text": "August 24"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "August 24 is the statutory Flag Day, even when holiday observance shifts.",
+    "sources": [
+      {
+        "title": "Liberian Ministry of Foreign Affairs – Flag Day proclamation",
+        "url": "https://www.mofa.gov.lr/node/6597",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-085",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many stripes are on the Liberian flag?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "11"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "15"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The flag has eleven alternating stripes.",
+    "sources": [
+      {
+        "title": "Liberian Ministry of Education – National Flag Day",
+        "url": "https://flagday.moe.gov.lr/flag-day",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-086",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many stars appear on Liberia's national flag?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "11"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The flag has one star.",
+    "sources": [
+      {
+        "title": "Liberian Ministry of Education – National Flag Day",
+        "url": "https://flagday.moe.gov.lr/flag-day",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-087",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "What color is the square containing the star on Liberia's flag?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blue"
+      },
+      {
+        "id": "B",
+        "text": "Red"
+      },
+      {
+        "id": "C",
+        "text": "White"
+      },
+      {
+        "id": "D",
+        "text": "Green"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The white star sits in a blue square.",
+    "sources": [
+      {
+        "title": "Archived World Factbook – Liberia flag description, 2024",
+        "url": "https://www.worldfactbook.co/edition.php?country=liberia&year=2024",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-088",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "What do the eleven stripes of Liberia's flag commemorate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signers of the Declaration of Independence"
+      },
+      {
+        "id": "B",
+        "text": "Early presidents"
+      },
+      {
+        "id": "C",
+        "text": "Founding ships"
+      },
+      {
+        "id": "D",
+        "text": "Original counties"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The stripes represent the eleven signers.",
+    "sources": [
+      {
+        "title": "Archived World Factbook – Liberia flag description, 2024",
+        "url": "https://www.worldfactbook.co/edition.php?country=liberia&year=2024",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-089",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which phrase is Liberia's national motto?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peace and Progress"
+      },
+      {
+        "id": "B",
+        "text": "Freedom and Justice"
+      },
+      {
+        "id": "C",
+        "text": "Unity, Freedom and Justice"
+      },
+      {
+        "id": "D",
+        "text": "The Love of Liberty Brought Us Here"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The motto appears in the country's national symbolism.",
+    "sources": [
+      {
+        "title": "Liberia Permanent Mission – About Liberia",
+        "url": "https://www.liberia-unog.ch/about-liberia.html",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-090",
+    "category": "Liberian History",
+    "subcategory": "Symbols",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "question": "In which year was the act establishing August 24 as National Flag Day approved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1915"
+      },
+      {
+        "id": "B",
+        "text": "1986"
+      },
+      {
+        "id": "C",
+        "text": "1847"
+      },
+      {
+        "id": "D",
+        "text": "1951"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The act was approved in October 1915.",
+    "sources": [
+      {
+        "title": "Liberian Ministry of Foreign Affairs – Flag Day proclamation",
+        "url": "https://www.mofa.gov.lr/node/6597",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-091",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "In which year did Liberia's present constitutional framework enter into force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2003"
+      },
+      {
+        "id": "B",
+        "text": "1847"
+      },
+      {
+        "id": "C",
+        "text": "1980"
+      },
+      {
+        "id": "D",
+        "text": "1986"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The second republican constitution took effect in January 1986.",
+    "sources": [
+      {
+        "title": "WIPO Lex – Liberia Constitution effective date",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/8556",
+        "evidenceType": "search_excerpt"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-092",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "How many branches of government does the 1986 Constitution establish?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The government is divided into legislative, executive and judicial branches.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-093",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "question": "Which branch of government includes the Senate and House of Representatives?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Legislative"
+      },
+      {
+        "id": "B",
+        "text": "Judicial"
+      },
+      {
+        "id": "C",
+        "text": "Military"
+      },
+      {
+        "id": "D",
+        "text": "Executive"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The two chambers make up the Legislature.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-094",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 50 of the 1986 Constitution, how long is a presidential term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 years"
+      },
+      {
+        "id": "B",
+        "text": "5 years"
+      },
+      {
+        "id": "C",
+        "text": "9 years"
+      },
+      {
+        "id": "D",
+        "text": "6 years"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Article 50 sets a six-year term.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-095",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 50, what is the maximum number of presidential terms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The constitution limits presidential service to two terms.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-096",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 45, how many senators does each county elect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Each county elects two senators.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-097",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 45, what is the regular term of a Liberian senator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 years"
+      },
+      {
+        "id": "B",
+        "text": "4 years"
+      },
+      {
+        "id": "C",
+        "text": "12 years"
+      },
+      {
+        "id": "D",
+        "text": "6 years"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The standard Senate term is nine years.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-098",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 48, how long is a representative's regular term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 years"
+      },
+      {
+        "id": "B",
+        "text": "5 years"
+      },
+      {
+        "id": "C",
+        "text": "6 years"
+      },
+      {
+        "id": "D",
+        "text": "4 years"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Representatives are elected for six years.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-099",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under Article 51, who serves as President of the Senate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minister of Justice"
+      },
+      {
+        "id": "B",
+        "text": "Vice President of Liberia"
+      },
+      {
+        "id": "C",
+        "text": "Chief Justice"
+      },
+      {
+        "id": "D",
+        "text": "Speaker of the House"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The vice president presides over the Senate.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  },
+  {
+    "id": "LH-100",
+    "category": "Liberian History",
+    "subcategory": "Constitution",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "question": "Under the 1986 Constitution, which court exercises the highest judicial authority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tax Court"
+      },
+      {
+        "id": "B",
+        "text": "Supreme Court"
+      },
+      {
+        "id": "C",
+        "text": "Circuit Court"
+      },
+      {
+        "id": "D",
+        "text": "Magisterial Court"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Article 65 vests judicial authority in the Supreme Court and subordinate courts.",
+    "sources": [
+      {
+        "title": "Constitute Project – Liberia 1986 Constitution",
+        "url": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+        "evidenceType": "page_text"
+      }
+    ],
+    "reviewStatus": "pending_independent_approval",
+    "version": 1
+  }
+]
